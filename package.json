@@ -1,0 +1,23 @@
+{
+  "name": "aws_project_campos",
+  "version": "1.0.0",
+  "description": "Proyecto Final AWS Campos",
+  "license": "ISC",
+  "author": "Daniel Fabián Campos Vázquez",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "demon": "^0.0.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^7.9.1",
+    "morgan": "^1.12.1",
+    "no": "^0.0.1",
+    "nodemon": "^3.1.14"
+  }
+}
